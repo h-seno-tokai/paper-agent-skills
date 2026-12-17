@@ -1,0 +1,9 @@
+# Downloaded paper sources, translations, and PDFs
+papers/*
+!papers/.gitkeep
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
